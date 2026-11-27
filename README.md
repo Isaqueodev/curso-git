@@ -1,2 +1,4 @@
 # curso-git
-Testando o Github
+Resositório do curso git
+
+Nossa primeira alteração no repositório GIT
